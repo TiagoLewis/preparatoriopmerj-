@@ -22,6 +22,7 @@
 <link rel="preconnect" href="https://angradosreis.institutosouto.com.br">
 <link rel="preconnect" href="https://institutosouto.com.br">
 <link rel="dns-prefetch" href="https://connect.facebook.net">
+<link rel="preconnect" href="https://data.hub.la">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&family=JetBrains+Mono:wght@700&display=optional" rel="stylesheet">
@@ -1089,7 +1090,7 @@ fbq('track','PageView');
         <li><svg><use href="#i-check"/></svg>Atualização gratuita pós-edital</li>
       </ul>
       <p class="pproof"><b>+4.000 alunos</b> aprovados com o Prof. Ismael!</p>
-      <a class="btn" href="https://pay.hub.la/MRt31dx2WIjMVSZJgprj" target="_blank" rel="noopener"><span class="ic"><svg><use href="#i-shield"/></svg></span>QUERO GARANTIR MINHA VAGA</a>
+      <a class="btn" href="https://pay.hub.la/nqJmWgqp9uQO4O5Z4PYw" target="_blank" rel="noopener"><span class="ic"><svg><use href="#i-shield"/></svg></span>QUERO GARANTIR MINHA VAGA</a>
       <div class="pays"><span>PIX</span><span>VISA</span><span>MASTERCARD</span><span>ELO</span></div>
       <div class="trust"><span><svg><use href="#i-lock"/></svg>Compra segura</span><span><svg><use href="#i-bolt"/></svg>Acesso imediato</span><span><svg><use href="#i-shield"/></svg>Garantia de 7 dias</span></div>
     </div>
@@ -1362,9 +1363,6 @@ $$('.js-wa').forEach(a=>a.addEventListener('click',()=>px('Contact')));
 /* economiza CPU/bateria com a aba em segundo plano */
 document.addEventListener("visibilitychange",()=>{ document.body.classList.toggle("paused",document.hidden); if(document.hidden) $$("video").forEach(v=>v.pause()); });
 
-/* repassa UTMs/parâmetros da URL para o checkout da Hubla */
-if(location.search){ $$('a[href*="hub.la"],a[href*="pay.hubla.app"]').forEach(a=>{ a.href += (a.href.includes("?")?"&":"?") + location.search.slice(1); }); }
-
 /* toasts */
 const tbox=$("#toasts"); let ti=0;
 const showToast=()=>{
@@ -1376,5 +1374,8 @@ const showToast=()=>{
 };
 setTimeout(()=>{showToast();setInterval(showToast,9000)},4000);
 </script>
+
+<!-- Hubla: rastreamento de UTMs (tag da conta, a mesma para todas as páginas) -->
+<script src="https://data.hub.la/hub.min.js?wk=wk_ge7WD9tOLUSjFyTnQ2jzczczeEO2" defer></script>
 </body>
 </html>
